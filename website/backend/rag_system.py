@@ -1,7 +1,13 @@
 import os
+import sys
+from pathlib import Path
 import google.generativeai as genai
-from data_preprocessing import get_vector_store, initialize_vector_store
 from dotenv import load_dotenv
+
+# Add backend directory to path
+sys.path.insert(0, str(Path(__file__).parent))
+
+from data_preprocessing import get_vector_store, initialize_vector_store
 
 load_dotenv()
 
