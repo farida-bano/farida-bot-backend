@@ -221,4 +221,4 @@ async def chat_stream_endpoint(request: Request, current_user: str = Depends(get
 
 if __name__ == "__main__":
     print("Running FastAPI application with Uvicorn.")
-    uvicorn.run(app, host="0.0.0.0", port=7860)
+    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", 7860)))

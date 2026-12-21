@@ -1,1 +1,5 @@
 website/frontend/static/img/*.png
+
+__pycache__/
+*.pyc
+.DS_Store
